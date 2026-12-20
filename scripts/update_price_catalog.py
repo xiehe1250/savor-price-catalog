@@ -57,7 +57,7 @@ def fetch_open_prices_median(currency: str, category_tag: str, page_size: int = 
     params = urllib.parse.urlencode(
         {
             "currency": currency,
-            "product_category_tag": category_tag,
+            "category_tag": category_tag,
             "order_by": "-date",
             "size": str(page_size),
         }
