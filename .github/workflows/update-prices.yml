@@ -1,0 +1,36 @@
+name: Update Price Catalog
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch latest public retail prices
+        run: python3 scripts/update_price_catalog.py
+
+      - name: Commit updated prices.json if changed
+        run: |
+          if git diff --quiet legal-pages/data/prices.json 2>/dev/null && [ -z "$(git status --porcelain legal-pages/data/prices.json)" ]; then
+            echo "No changes in prices.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add legal-pages/data/prices.json
+          git commit -m "chore(prices): update retail price benchmark $(date -u +%Y-%m-%d)"
+          git push
