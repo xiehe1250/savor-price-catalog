@@ -1,0 +1,57 @@
+{
+  "version": "2026-12",
+  "updatedAt": "2026-12-20",
+  "sourceLabel": "Open Prices 公开零售中位价",
+  "prices": {
+    "USD": {
+      "apple": 8.54,
+      "banana": 7.24,
+      "beef": 7.99,
+      "bread_toast": 7.99,
+      "broccoli": 9.04,
+      "carrot": 8.49,
+      "cereal_oats": 9.99,
+      "cheese_butter": 5.99,
+      "chicken_breast": 8.14,
+      "coffee_beans": 5.99,
+      "cooking_oil": 7.99,
+      "eggs": 6.59,
+      "juice_tea": 8.24,
+      "milk": 6.99,
+      "noodles_pasta": 9.04,
+      "onion": 9.14,
+      "pork": 7.49,
+      "potato": 6.99,
+      "rice": 6.99,
+      "salmon": 7.74,
+      "shrimp": 5.99,
+      "soy_sauce": 8.24,
+      "spinach": 9.24,
+      "tofu": 8.89,
+      "tomato": 5.99,
+      "yogurt": 9.24
+    },
+    "CNY": {
+      "beef": 70.97,
+      "bread_toast": 70.97,
+      "carrot": 70.97,
+      "cereal_oats": 70.97,
+      "cheese_butter": 70.97,
+      "chicken_breast": 70.97,
+      "coffee_beans": 70.97,
+      "cooking_oil": 70.97,
+      "eggs": 70.97,
+      "juice_tea": 70.97,
+      "milk": 70.97,
+      "noodles_pasta": 70.97,
+      "rice": 70.97,
+      "salmon": 70.97,
+      "soy_sauce": 70.97,
+      "yogurt": 70.97
+    }
+  },
+  "regionMultipliers": {
+    "CN": 1.0,
+    "US": 1.0
+  }
+}
