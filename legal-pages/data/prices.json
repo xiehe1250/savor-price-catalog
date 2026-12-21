@@ -1,11 +1,11 @@
 {
   "version": "2026-12",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "sourceLabel": "Open Prices 公开零售中位价",
   "prices": {
     "USD": {
       "apple": 8.54,
-      "banana": 7.24,
+      "banana": 1.57,
       "beef": 7.99,
       "bread_toast": 7.99,
       "broccoli": 9.04,
